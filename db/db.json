@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": "1934a079-7f52-4915-9e4a-f287752dbe20",
+      "name": "Mauli Phad",
+      "email": "mauliphad76@gmail.com",
+      "password": "$2a$12$TtLvKcRfe9X2Xmt4aNO5m.Cpzr6sFlIm49PX/UauxM43rUZQJqd8.",
+      "role": "admin",
+      "isActive": true,
+      "createdAt": "2026-05-16T04:25:08.633Z",
+      "lastLogin": null,
+      "loginCount": 0
+    },
+    {
+      "id": "f2de81fb-b4d7-4e5e-bb25-fdf58d25e73a",
+      "name": "Adity Kamble",
+      "email": "aditykable56@gmail.com",
+      "password": "$2a$12$7jIte9i5UaZchzH2JqwC3OCxW6uYOts8KLeWrSAw9ZeiP4p.RyRum",
+      "role": "user",
+      "isActive": true,
+      "createdAt": "2026-05-16T04:28:04.018Z",
+      "lastLogin": null,
+      "loginCount": 0
+    }
+  ],
+  "sessions": [],
+  "loginAttempts": [
+    {
+      "email": "mauliphad76@gmail.com",
+      "time": 1778905399852
+    }
+  ]
+}
